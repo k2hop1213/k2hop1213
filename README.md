@@ -20,5 +20,5 @@
 
 ## 📫 Contact
 
-k2hop68@inu.ac.kr
+k2hop68@inu.ac.kr \n
 k2hop1213@naver.com
