@@ -1,7 +1,6 @@
 
 # Hi, I'm k2hop1213 👋
 
----
 
 ## 📌 Projects
 
