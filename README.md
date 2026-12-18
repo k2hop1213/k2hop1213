@@ -14,11 +14,10 @@
 
 ## 🛠 Tech
 
-`C` `C++` `Python` `Dart/Flutter` `Java` `Arduino/PlatformIO` `Git` `Linux`
+`C` `C++` `Python` `MATLAB` `Arduino/PlatformIO` `Git` `Linux`
 
 
 ## 📫 Contact
 
 k2hop68@inu.ac.kr  
-
 k2hop1213@naver.com
