@@ -1,5 +1,7 @@
 # Hi, I'm KyuHyun Kim 👋
 
+인천대학교 2학년. 마이크로컨트롤러와 ROS 2로 하드웨어를 움직이고, 생기는 문제를 타이밍·신호 단위까지 따라가 고칩니다.
+
 ## 🔌 Embedded · Robotics
 
 | 프로젝트 | 무엇을 | 핵심 문제와 해결 | 역할 |
@@ -17,14 +19,15 @@
 | [✏️ Quick, Draw! 낙서 인식](https://github.com/k2hop1213/quickdraw-object-recognition) | 28×28 낙서 15종 분류, 마우스로 그리면 바로 인식하는 UI | test 정확도 77.9% → **88.4%** |
 | [🎵 Spotify 인기도 예측](https://github.com/k2hop1213/spotify-popularity-prediction) | 오디오 특성만으로는 설명력이 낮음 → 순위 관점으로 평가, seed 10회 반복 | 예측 상위 10% 중 인기곡 **28.5%** (하위 10%는 1.2%) |
 
-⚡ AI 에이전트로 만든 팀 프로젝트
+## ⚡ AI 에이전트로 만든 팀 프로젝트
 
 코드는 Claude Code가 작성했습니다. 저는 기획, 작업 쪼개기, AI 작업 흐름 설계, 결과 검토와 배포를 맡았습니다.
-| 프로젝트 | 무엇을 | 역할 |
+
+| 프로젝트 | 무엇을 | 내가 한 것 |
 |---|---|---|
-| [🎬 haru-reels](https://github.com/k2hop1213/vibe-coding-contest) | 사진·일기로 대학생활 릴스를 만드는 웹앱 (바이브코딩 대회). Claude Code 커맨드로 기획 → 이슈 → 리뷰 흐름 설계 | PM · 배포, 브라우저 MP4 합성 |
-| [🗺️ 안양 균형발전 내비게이터](https://github.com/AnyangNavigator/anyang_navigator) | 안양시 공공데이터로 동 단위 격차 진단, 시설 투입 효과 시뮬레이션 (2026 안양시 공공데이터·AI 경진대회) | PM · 백엔드 |
-| [🌫️ FogApp](https://github.com/FogMap2026/FogApp) | 직접 방문해 지도를 밝혀 나가는 탐험형 여행 플랫폼 | 여행 성향 매칭 시스템 |
+| [🎬 haru-reels](https://github.com/k2hop1213/vibe-coding-contest) | 사진·일기로 대학생활 릴스를 만드는 웹앱 (바이브코딩 대회) | PM · Claude Code 커맨드(`/kickoff` `/task` `/review`)로 팀 협업 흐름 설계 · 배포 |
+| [🗺️ 안양 균형발전 내비게이터](https://github.com/AnyangNavigator/anyang_navigator) | 안양시 공공데이터로 동 단위 격차 진단, 시설 투입 효과 시뮬레이션 (2026 안양시 공공데이터·AI 경진대회) | PM · 깃허브 관리 |
+| [🌫️ FogApp](https://github.com/FogMap2026/FogApp) | 직접 방문해 지도를 밝혀 나가는 탐험형 여행 플랫폼 | 여행 성향 매칭 기능 담당 |
 
 ## 🛠 Tech
 
