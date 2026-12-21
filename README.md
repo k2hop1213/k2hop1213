@@ -17,8 +17,9 @@
 | [✏️ Quick, Draw! 낙서 인식](https://github.com/k2hop1213/quickdraw-object-recognition) | 28×28 낙서 15종 분류, 마우스로 그리면 바로 인식하는 UI | test 정확도 77.9% → **88.4%** |
 | [🎵 Spotify 인기도 예측](https://github.com/k2hop1213/spotify-popularity-prediction) | 오디오 특성만으로는 설명력이 낮음 → 순위 관점으로 평가, seed 10회 반복 | 예측 상위 10% 중 인기곡 **28.5%** (하위 10%는 1.2%) |
 
-## 👥 Team Projects
+⚡ AI 에이전트로 만든 팀 프로젝트
 
+코드는 Claude Code가 작성했습니다. 저는 기획, 작업 쪼개기, AI 작업 흐름 설계, 결과 검토와 배포를 맡았습니다.
 | 프로젝트 | 무엇을 | 역할 |
 |---|---|---|
 | [🎬 haru-reels](https://github.com/k2hop1213/vibe-coding-contest) | 사진·일기로 대학생활 릴스를 만드는 웹앱 (바이브코딩 대회). Claude Code 커맨드로 기획 → 이슈 → 리뷰 흐름 설계 | PM · 배포, 브라우저 MP4 합성 |
