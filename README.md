@@ -1,4 +1,4 @@
-# Hi, I'm KyuHyun Kim 👋
+# Hi, I'm GyuHyeon Kim 👋
 
 인천대학교 임베디드시스템공학과
 
