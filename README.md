@@ -1,6 +1,6 @@
 # Hi, I'm KyuHyun Kim 👋
 
-인천대학교 임베디드시스템공학과에서 공부하며
+인천대학교 임베디드시스템공학과
 
 ## 🔌 Embedded · Robotics
 
